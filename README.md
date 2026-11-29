@@ -1,7 +1,7 @@
 # cta4j Java SDK
 
 [![Maven Central](https://img.shields.io/maven-central/v/com.cta4j/cta4j-java-sdk)](https://central.sonatype.com/artifact/com.cta4j/cta4j-java-sdk)
-[![Build & Test](https://github.com/lbkulinski/cta4j-java-sdk/actions/workflows/build.yaml/badge.svg)](https://github.com/lbkulinski/cta4j-java-sdk/actions/workflows/build.yaml)
+[![Build & Test](https://github.com/lbkulinski/cta4j-java-sdk/actions/workflows/merge.yaml/badge.svg?branch=main)](https://github.com/lbkulinski/cta4j-java-sdk/actions/workflows/merge.yaml)
 [![Javadoc](https://javadoc.io/badge2/com.cta4j/cta4j-java-sdk/javadoc.svg)](https://javadoc.io/doc/com.cta4j/cta4j-java-sdk)
 ![Java Version](https://img.shields.io/badge/Java-21%2B-orange)
 [![License](https://img.shields.io/github/license/lbkulinski/cta4j-java-sdk)](LICENSE)
