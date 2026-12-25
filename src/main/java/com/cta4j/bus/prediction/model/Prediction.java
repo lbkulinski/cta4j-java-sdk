@@ -10,7 +10,7 @@ import java.util.Objects;
 
 /// Represents a bus arrival prediction.
 ///
-/// @param predictionType the type of this prediction
+/// @param type the type of this prediction
 /// @param stopId the unique identifier of the stop for which this prediction was generated
 /// @param stopName the display name of the stop for which this prediction was generated
 /// @param vehicleId the unique identifier of the vehicle for which this prediction was generated
@@ -28,7 +28,7 @@ import java.util.Objects;
 /// @param metadata the metadata associated with this prediction
 @NullMarked
 public record Prediction(
-    PredictionType predictionType,
+    PredictionType type,
     String stopId,
     String stopName,
     String vehicleId,
@@ -43,7 +43,7 @@ public record Prediction(
 ) {
     /// Constructs a `Prediction`.
     ///
-    /// @param predictionType the type of the prediction
+    /// @param type the type of the prediction
     /// @param stopId the unique identifier of the stop for which the prediction was generated
     /// @param stopName the display name of the stop for which the prediction was generated
     /// @param vehicleId the unique identifier of the vehicle for which the prediction was generated
@@ -59,10 +59,10 @@ public record Prediction(
     ///                    with the prediction
     /// @param delayed whether the vehicle associated with the prediction is currently delayed, if known
     /// @param metadata the metadata associated with the prediction
-    /// @throws NullPointerException if `predictionType`, `stopId`, `stopName`, `vehicleId`, `distanceToStop`,
-    /// `routeId`, `routeDesignator`, `routeDirection`, `destination`, `arrivalTime`, or `metadata` is `null`
+    /// @throws NullPointerException if `type`, `stopId`, `stopName`, `vehicleId`, `distanceToStop`, `routeId`,
+    /// `routeDesignator`, `routeDirection`, `destination`, `arrivalTime`, or `metadata` is `null`
     public Prediction {
-        Objects.requireNonNull(predictionType);
+        Objects.requireNonNull(type);
         Objects.requireNonNull(stopId);
         Objects.requireNonNull(stopName);
         Objects.requireNonNull(vehicleId);

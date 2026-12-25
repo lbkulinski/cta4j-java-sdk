@@ -24,7 +24,7 @@ public interface TrainLocationsMapper {
     TrainLocations toDomain(CtaRoute route);
 
     @Mapping(target = "run", source = "rn")
-    @Mapping(target = "destinationStationId", source = "destSt")
+    @Mapping(target = "destinationStopId", source = "destSt")
     @Mapping(target = "destinationName", source = "destNm")
     @Mapping(target = "direction", source = "trDr", qualifiedByName = "map15ToTrainDirection")
     @Mapping(target = "nextStationId", source = "nextStaId")

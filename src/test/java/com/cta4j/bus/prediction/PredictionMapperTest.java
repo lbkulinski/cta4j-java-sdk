@@ -35,7 +35,7 @@ class PredictionMapperTest {
         assertThat(prediction.routeId()).isEqualTo("8");
         assertThat(prediction.destination()).isEqualTo("Waveland/Broadway");
         assertThat(prediction.delayed()).isFalse();
-        assertThat(prediction.predictionType()).isEqualTo(PredictionType.ARRIVAL);
+        assertThat(prediction.type()).isEqualTo(PredictionType.ARRIVAL);
     }
 
     @Test
@@ -58,6 +58,6 @@ class PredictionMapperTest {
 
         Prediction prediction = PredictionMapper.INSTANCE.toDomain(wire);
 
-        assertThat(prediction.predictionType()).isEqualTo(PredictionType.DEPARTURE);
+        assertThat(prediction.type()).isEqualTo(PredictionType.DEPARTURE);
     }
 }

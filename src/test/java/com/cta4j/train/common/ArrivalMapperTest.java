@@ -30,7 +30,7 @@ class ArrivalMapperTest {
         assertThat(arrival.stopId()).isEqualTo("30070");
         assertThat(arrival.stopDescription()).isEqualTo("Service toward O'Hare");
         assertThat(arrival.line()).isEqualTo(TrainLine.RED);
-        assertThat(arrival.destinationStationId()).isEqualTo("30077");
+        assertThat(arrival.destinationStopId()).isEqualTo("30077");
         assertThat(arrival.destinationName()).isEqualTo("O'Hare");
         assertThat(arrival.approaching()).isFalse();
         assertThat(arrival.scheduled()).isFalse();

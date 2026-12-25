@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [9.0.0] - 2026-12-25
+
+### Changed
+
+- Bumped `tools.jackson.core:jackson-databind` from **3.3.0** → **3.3.1**
+- Bumped `org.apache.httpcomponents.client5:httpclient5-fluent` from **5.6.5** → **5.7**
+- Bumped `org.wiremock:wiremock` from **3.13.2** → **3.13.3**
+- Bumped `org.apache.maven.plugins:maven-surefire-plugin` from **3.6.1** → **3.7.0**
+
+### Breaking Changes ⚠️
+
+- **Renamed `Prediction.predictionType()` to `Prediction.type()`.**
+- **Renamed `Arrival.destinationStationId()` to `Arrival.destinationStopId()`.** The value is a stop ID, so the old
+  name was incorrect. The value itself is unchanged.
+- **Renamed `LocationTrain.destinationStationId()` to `LocationTrain.destinationStopId()`**, for the same reason.
+
 ## [8.0.2] - 2026-11-23
 
 ### Changed
@@ -364,7 +380,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `TrainClient` class with methods to interact with CTA Train API.
 - `BusClient` class with methods to interact with CTA Bus API.
 
-[Unreleased]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v8.0.2...HEAD
+[Unreleased]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v9.0.0...HEAD
+[9.0.0]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v8.0.2...v9.0.0
 [8.0.2]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v8.0.1...v8.0.2
 [8.0.1]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v8.0.0...v8.0.1
 [8.0.0]: https://github.com/lbkulinski/cta4j-java-sdk/compare/v7.0.1...v8.0.0

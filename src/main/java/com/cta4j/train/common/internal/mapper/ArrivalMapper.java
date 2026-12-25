@@ -17,7 +17,7 @@ public interface ArrivalMapper {
     @Mapping(target = "stopId", source = "stpId")
     @Mapping(target = "stopDescription", source = "stpDe")
     @Mapping(target = "line", source = "rt", qualifiedByName = "mapLine")
-    @Mapping(target = "destinationStationId", source = "destSt")
+    @Mapping(target = "destinationStopId", source = "destSt")
     @Mapping(target = "destinationName", source = "destNm")
     @Mapping(target = "predictionTime", source = "prdt", qualifiedByName = "mapTimestamp")
     @Mapping(target = "arrivalTime", source = "arrT", qualifiedByName = "mapTimestamp")
