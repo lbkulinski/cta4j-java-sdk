@@ -15,7 +15,7 @@ import java.util.Objects;
 /// @param stopId the unique identifier of the stop for which this arrival was generated
 /// @param stopDescription the display name of the stop for which this arrival was generated
 /// @param line the train line associated with this arrival, if applicable
-/// @param destinationStationId the unique identifier of the destination station for this arrival
+/// @param destinationStopId the unique identifier of the destination stop for this arrival
 /// @param destinationName the display name of the destination station for this arrival
 /// @param predictionTime the date and time (UTC) this arrival was generated
 /// @param arrivalTime the date and time (UTC) of a train’s arrival or departure to the stop associated with this
@@ -32,7 +32,7 @@ public record Arrival(
     String stopId,
     String stopDescription,
     @Nullable TrainLine line,
-    String destinationStationId,
+    String destinationStopId,
     String destinationName,
     Instant predictionTime,
     Instant arrivalTime,
@@ -49,7 +49,7 @@ public record Arrival(
     /// @param stopId the unique identifier of the stop for which the arrival was generated
     /// @param stopDescription the display name of the stop for which the arrival was generated
     /// @param line the train line associated with the arrival, if applicable
-    /// @param destinationStationId the unique identifier of the destination station for the arrival
+    /// @param destinationStopId the unique identifier of the destination stop for the arrival
     /// @param destinationName the display name of the destination station for the arrival
     /// @param predictionTime the date and time (UTC) the arrival was generated
     /// @param arrivalTime the date and time (UTC) of a train’s arrival or departure to the stop associated with the
@@ -59,14 +59,14 @@ public record Arrival(
     /// @param delayed whether the train associated with the arrival is currently delayed
     /// @param fault whether the train associated with the arrival is currently experiencing a fault
     /// @param metadata the metadata associated with the arrival
-    /// @throws NullPointerException if `stationId`, `stationName`, `stopId`, `stopDescription`,
-    /// `destinationStationId`, `destinationName`, `predictionTime`, `arrivalTime`, or `metadata` is `null`
+    /// @throws NullPointerException if `stationId`, `stationName`, `stopId`, `stopDescription`, `destinationStopId`,
+    /// `destinationName`, `predictionTime`, `arrivalTime`, or `metadata` is `null`
     public Arrival {
         Objects.requireNonNull(stationId);
         Objects.requireNonNull(stationName);
         Objects.requireNonNull(stopId);
         Objects.requireNonNull(stopDescription);
-        Objects.requireNonNull(destinationStationId);
+        Objects.requireNonNull(destinationStopId);
         Objects.requireNonNull(destinationName);
         Objects.requireNonNull(predictionTime);
         Objects.requireNonNull(arrivalTime);

@@ -14,7 +14,7 @@ import java.util.Objects;
 /// may not be populated or described correctly.
 ///
 /// @param run the run number of this train
-/// @param destinationStationId the unique identifier of the destination station for this train
+/// @param destinationStopId the unique identifier of the destination stop for this train
 /// @param destinationName the display name of the destination station for this train
 /// @param direction the direction of travel of this train
 /// @param nextStationId the unique identifier of the next station for this train
@@ -29,7 +29,7 @@ import java.util.Objects;
 @NullMarked
 public record LocationTrain(
     String run,
-    String destinationStationId,
+    String destinationStopId,
     String destinationName,
     TrainDirection direction,
     String nextStationId,
@@ -45,7 +45,7 @@ public record LocationTrain(
     /// Constructs a `LocationTrain`.
     ///
     /// @param run the run number of the train
-    /// @param destinationStationId the unique identifier of the destination station for the train
+    /// @param destinationStopId the unique identifier of the destination stop for the train
     /// @param destinationName the display name of the destination station for the train
     /// @param direction the direction of travel of the train
     /// @param nextStationId the unique identifier of the next station for the train
@@ -57,11 +57,11 @@ public record LocationTrain(
     /// @param delayed whether the train is currently delayed
     /// @param flags the flags associated with the train, if applicable
     /// @param coordinates the current coordinates of the train
-    /// @throws NullPointerException if `run`, `destinationStationId`, `destinationName`, `direction`, `nextStationId`,
+    /// @throws NullPointerException if `run`, `destinationStopId`, `destinationName`, `direction`, `nextStationId`,
     /// `nextStopId`, `nextStationName`, `predictionTime`, `arrivalTime`, or `coordinates` is `null`
     public LocationTrain {
         Objects.requireNonNull(run);
-        Objects.requireNonNull(destinationStationId);
+        Objects.requireNonNull(destinationStopId);
         Objects.requireNonNull(destinationName);
         Objects.requireNonNull(direction);
         Objects.requireNonNull(nextStationId);

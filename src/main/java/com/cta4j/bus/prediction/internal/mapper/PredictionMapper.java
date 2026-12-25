@@ -13,7 +13,7 @@ import org.mapstruct.factory.Mappers;
 public interface PredictionMapper {
     PredictionMapper INSTANCE = Mappers.getMapper(PredictionMapper.class);
 
-    @Mapping(target = "predictionType", source = "typ", qualifiedByName = "mapPredictionType")
+    @Mapping(target = "type", source = "typ", qualifiedByName = "mapPredictionType")
     @Mapping(target = "stopId", source = "stpid")
     @Mapping(target = "stopName", source = "stpnm")
     @Mapping(target = "vehicleId", source = "vid")

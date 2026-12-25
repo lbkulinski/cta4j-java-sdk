@@ -57,7 +57,7 @@ class TrainLocationsMapperTest {
         LocationTrain train = TrainLocationsMapper.INSTANCE.toDomain(wire);
 
         assertThat(train.run()).isEqualTo("123");
-        assertThat(train.destinationStationId()).isEqualTo("30077");
+        assertThat(train.destinationStopId()).isEqualTo("30077");
         assertThat(train.destinationName()).isEqualTo("O'Hare");
         assertThat(train.direction()).isEqualTo(TrainDirection.NORTHBOUND);
         assertThat(train.nextStationId()).isEqualTo("40100");
